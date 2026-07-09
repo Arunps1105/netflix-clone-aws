@@ -1,0 +1,175 @@
+import heroBackdrop from "../assets/hero.jpg";
+import heroPoster from "../assets/hero.png";
+
+const baseMovies = [
+  {
+    id: "shadow-protocol",
+    title: "Shadow Protocol",
+    overview:
+      "A former intelligence analyst uncovers a covert operation that could shut down every major city in the world.",
+    runtime: 128,
+    genres: ["Action", "Thriller"],
+    releaseDate: "2026-03-14",
+    voteAverage: 8.7,
+    language: "EN",
+    poster: heroPoster,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "midnight-drive",
+    title: "Midnight Drive",
+    overview:
+      "A getaway driver with one final job races through a neon city while old enemies close in from every direction.",
+    runtime: 116,
+    genres: ["Action", "Crime"],
+    releaseDate: "2025-11-21",
+    voteAverage: 8.2,
+    language: "EN",
+    poster: heroBackdrop,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "laugh-track",
+    title: "Laugh Track",
+    overview:
+      "A struggling comedian turns a disastrous tour into the most honest, chaotic, and hilarious week of his life.",
+    runtime: 101,
+    genres: ["Comedy"],
+    releaseDate: "2024-08-02",
+    voteAverage: 7.5,
+    language: "EN",
+    poster: heroPoster,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "after-dark",
+    title: "After Dark",
+    overview:
+      "A group of friends discover that the quiet house they rented has been waiting for them for decades.",
+    runtime: 109,
+    genres: ["Horror", "Mystery"],
+    releaseDate: "2025-10-31",
+    voteAverage: 7.9,
+    language: "EN",
+    poster: heroBackdrop,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "city-of-stars",
+    title: "City of Stars",
+    overview:
+      "Two artists fall in love while chasing impossible dreams across music halls, rooftops, and rainy avenues.",
+    runtime: 123,
+    genres: ["Romance", "Drama"],
+    releaseDate: "2023-12-15",
+    voteAverage: 8.4,
+    language: "EN",
+    poster: heroPoster,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "blue-planet-files",
+    title: "Blue Planet Files",
+    overview:
+      "A cinematic documentary following scientists protecting fragile oceans from climate pressure and illegal trade.",
+    runtime: 94,
+    genres: ["Documentary"],
+    releaseDate: "2024-04-19",
+    voteAverage: 8.8,
+    language: "EN",
+    poster: heroBackdrop,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "pixel-kingdom",
+    title: "Pixel Kingdom",
+    overview:
+      "A young inventor enters a digital kingdom where courage, friendship, and imagination rewrite the rules.",
+    runtime: 98,
+    genres: ["Animation", "Adventure"],
+    releaseDate: "2026-01-09",
+    voteAverage: 8.1,
+    language: "EN",
+    poster: heroPoster,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "the-last-signal",
+    title: "The Last Signal",
+    overview:
+      "When a deep-space message reaches Earth, a small research team must decide whether to answer it.",
+    runtime: 132,
+    genres: ["Sci-Fi", "Drama"],
+    releaseDate: "2025-06-27",
+    voteAverage: 8.5,
+    language: "EN",
+    poster: heroBackdrop,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "office-hours",
+    title: "Office Hours",
+    overview:
+      "A burned-out manager and her eccentric team try to save their company without losing their minds.",
+    runtime: 104,
+    genres: ["Comedy", "Drama"],
+    releaseDate: "2024-02-23",
+    voteAverage: 7.4,
+    language: "EN",
+    poster: heroPoster,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "blackout-run",
+    title: "Blackout Run",
+    overview:
+      "A rescue pilot crosses a city-wide blackout to deliver medicine before time runs out.",
+    runtime: 119,
+    genres: ["Action", "Adventure"],
+    releaseDate: "2025-07-18",
+    voteAverage: 8.0,
+    language: "EN",
+    poster: heroBackdrop,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "silent-room",
+    title: "Silent Room",
+    overview:
+      "A sound engineer investigates a recording that captures voices from a place no one should hear.",
+    runtime: 106,
+    genres: ["Horror", "Thriller"],
+    releaseDate: "2023-09-29",
+    voteAverage: 7.8,
+    language: "EN",
+    poster: heroPoster,
+    backdrop: heroBackdrop,
+  },
+  {
+    id: "paper-hearts",
+    title: "Paper Hearts",
+    overview:
+      "A letterpress artist and a travel writer reconnect through a box of unsent letters.",
+    runtime: 112,
+    genres: ["Romance"],
+    releaseDate: "2024-05-10",
+    voteAverage: 7.7,
+    language: "EN",
+    poster: heroBackdrop,
+    backdrop: heroBackdrop,
+  },
+];
+
+export const categories = {
+  trending: baseMovies.slice(0, 8),
+  popular: [baseMovies[1], baseMovies[4], baseMovies[7], baseMovies[0], baseMovies[9], baseMovies[2], baseMovies[5], baseMovies[8]],
+  topRated: [...baseMovies].sort((a, b) => b.voteAverage - a.voteAverage).slice(0, 8),
+  action: baseMovies.filter((movie) => movie.genres.includes("Action")),
+  comedy: baseMovies.filter((movie) => movie.genres.includes("Comedy")),
+  horror: baseMovies.filter((movie) => movie.genres.includes("Horror")),
+  romance: baseMovies.filter((movie) => movie.genres.includes("Romance")),
+  documentary: baseMovies.filter((movie) => movie.genres.includes("Documentary")),
+  animation: baseMovies.filter((movie) => movie.genres.includes("Animation")),
+};
+
+export const movies = baseMovies;
